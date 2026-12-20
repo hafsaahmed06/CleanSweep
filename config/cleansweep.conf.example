@@ -1,0 +1,39 @@
+# Copy this file to cleansweep.conf and edit the paths for your machine.
+# This file is sourced as Bash; quote paths containing spaces.
+
+TARGET_PATHS=(
+    "${HOME}/Downloads"
+    "${HOME}/.cache"
+)
+
+# A protected path also protects all of its descendants.
+PROTECTED_PATHS=(
+    "/etc"
+    "/usr"
+    "/var"
+    "/boot"
+    "/proc"
+    "/sys"
+    "/dev"
+)
+
+# Thresholds used by the scanner. Ages are whole days.
+LARGE_FILE_BYTES=104857600
+OLD_FILE_DAYS=30
+
+# Bash filename patterns tested against each file's basename.
+TEMP_FILE_GLOBS=(
+    "*.tmp"
+    "*.temp"
+    "*~"
+    ".nfs*"
+)
+
+# Project markers stay protected unless this is explicitly set to true.
+ALLOW_PROJECT_ROOT_CLEANUP=false
+
+# These are relative to the repository root unless made absolute.
+STATE_DIR="state"
+QUEUE_DIR="queues"
+LOG_DIR="logs"
+REPORT_DIR="reports"

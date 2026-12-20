@@ -1,0 +1,8 @@
+/state/*
+!/state/.gitkeep
+/queues/*
+!/queues/.gitkeep
+/logs/*
+!/logs/.gitkeep
+/reports/*
+!/reports/.gitkeep
